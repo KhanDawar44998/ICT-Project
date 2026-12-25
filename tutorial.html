@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tutorials | Google Maps ICT Assignment</title>
+  <link rel="icon" type="image/svg+xml" href="images/pin-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="index.html">
+        <svg class="brand-pin" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M32 4C19.85 4 10 13.85 10 26c0 16.5 22 34 22 34s22-17.5 22-34C54 13.85 44.15 4 32 4z" fill="#4285F4"/>
+          <path d="M32 4C19.85 4 10 13.85 10 26c0 5.4 1.95 10.95 4.85 16.05L32 26V4z" fill="#EA4335"/>
+          <path d="M14.85 42.05C20.2 51.45 32 60 32 60V26L14.85 42.05z" fill="#FBBC05"/>
+          <path d="M32 60s11.8-8.55 17.15-17.95L32 26v34z" fill="#34A853"/>
+          <circle cx="32" cy="25" r="9.5" fill="#FFFFFF"/>
+        </svg>
+        <span class="brand-text">
+          <span>Google Maps</span>
+          <span class="brand-subtitle">ICT Project Hub</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label">Menu &#9776;</label>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="tutorial.html" class="active" aria-current="page">Tutorials</a></li>
+        <li><a href="benefits.html">Benefits &amp; Risks</a></li>
+        <li><a href="survey.html">Survey</a></li>
+        <li><a href="results.html">Results</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="main-content">
+    <section class="page-header">
+      <h1>Google Maps Tutorials</h1>
+      <p>
+        Follow these three structured tutorials to master everyday tasks in Google Maps.
+        Each step includes an illustrated screenshot placeholder and practical tips.
+      </p>
+    </section>
+
+    <!-- Tutorial 1 -->
+    <section class="tutorial-section" aria-labelledby="tut1-heading">
+      <div class="tutorial-header">
+        <h2 id="tut1-heading">How to Get Driving Directions</h2>
+        <p>Plan a safe, efficient car journey from start to finish with custom route options.</p>
+      </div>
+
+      <ol class="tutorial-steps">
+        <li>
+          <div class="step-text">
+            <div>
+              <h3>Open Google Maps &amp; Tap the Search Bar</h3>
+              <p>Launch Google Maps on your smartphone or desktop browser, then select the top search bar and type your destination address or landmark name.</p>
+            </div>
+          </div>
+          <div class="step-image">
+            <img src="https://placehold.co/600x375/1D2D52/9DBBFF?text=Step+1:+Search+Destination" alt="Screenshot showing destination text entered in the Google Maps search bar.">
+          </div>
+        </li>
+
+        <li>
+          <div class="step-text">
+            <div>
+              <h3>Select Directions &amp; Choose Driving Mode</h3>
+              <p>Click the blue <strong>Directions</strong> button on the place panel, confirm your starting location, and select the car icon at the top for driving routes.</p>
+            </div>
+          </div>
+          <div class="step-image">
+            <img src="https://placehold.co/600x375/1D2D52/9DBBFF?text=Step+2:+Choose+Car+Mode" alt="Screenshot highlighting the Directions button and the car travel mode tab.">
+          </div>
+        </li>
+
+        <li>
+          <div class="step-text">
+            <div>
+              <h3>Compare Alternate Routes &amp; Route Options</h3>
+              <p>Review the highlighted blue fastest route against gray alternatives, and open Route Options if you want to avoid tolls, highways, or ferries.</p>
+            </div>
+          </div>
+          <div class="step-image">
+            <img src="https://placehold.co/600x375/1D2D52/9DBBFF?text=Step+3:+Compare+Routes" alt="Screenshot comparing primary blue route and gray alternate route with travel time tags.">
+          </div>
+        </li>
+
+        <li>
+          <div class="step-text">
+            <div>
+              <h3>Tap Start to Begin Turn-by-Turn Guidance</h3>
+              <p>Press <strong>Start</strong> to activate voice prompts, live speed feedback, and real-time rerouting until you reach your destination.</p>
+            </div>
+          </div>
+          <div class="step-image">
+            <img src="https://placehold.co/600x375/1D2D52/9DBBFF?text=Step+4:+Tap+Start+Navigation" alt="Screenshot of active turn-by-turn driving navigation screen after tapping Start.">
+          </div>
+        </li>
+      </ol>
+
+      <aside class="worked-example" aria-labelledby="worked-example-heading">
+        <h3 id="worked-example-heading">Worked Example: Morning Trip from City Library to International Airport</h3>
+        <p>
+          Suppose a student needs to drive a family member from <strong>City Central Library</strong> to
+          <strong>Terminal 2 Departure Gate</strong> for a 9:30 AM flight while avoiding highway tolls:
+        </p>
+        <ul>
+          <li><strong>Input:</strong> Set origin to <em>City Central Library</em> and destination to <em>International Airport Terminal 2</em>, then select <strong>Depart at 7:45 AM</strong>.</li>
+          <li><strong>Route Settings:</strong> Open <strong>Options</strong> and check <strong>Avoid tolls</strong>. Google Maps recalculates from a 28-minute tollway (18 km) to a 34-minute ring-road route (21 km) saving $4.50.</li>
+          <li><strong>Live Check:</strong> A yellow congestion marker appears near Ring Road Exit 4 (+4 min delay), so the driver leaves at 7:40 AM and arrives comfortably at 8:18 AM.</li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- Tutorial 2 -->
+    <section class="tutorial-section" aria-labelledby="tut2-heading">
+      <div class="tutorial-header">
+        <h2 id="tut2-heading">How to Find a Restaurant</h2>
+        <p>Filter nearby dining options by rating, budget, cuisine, and current opening hours.</p>
+      </div>
+
+      <ol class="tutorial-steps">
+        <li>
+          <div class="step-text">
+            <div>
+              <h3>Tap the Restaurants Category Chip</h3>
+              <p>Under the search bar, tap the <strong>Restaurants</strong> shortcut pill or type a specific cuisine such as &ldquo;vegetarian cafe near me&rdquo;.</p>
+            </div>
+          </div>
+          <div class="step-image">
+            <img src="https://placehold.co/600x375/352C17/FFD166?text=Step+1:+Tap+Restaurants+Filter" alt="Screenshot showing the Restaurants category chip selected beneath the search box.">
+          </div>
+        </li>
+
+        <li>
+          <div class="step-text">
+            <div>
+              <h3>Apply Rating, Open Now &amp; Price Filters</h3>
+              <p>Use the filter bar to choose <strong>Open now</strong>, a minimum rating such as <strong>4.0+ stars</strong>, and your preferred price range.</p>
+            </div>
+          </div>
+          <div class="step-image">
+            <img src="https://placehold.co/600x375/352C17/FFD166?text=Step+2:+Filter+Rating+%26+Hours" alt="Screenshot displaying rating, open now, and price filter pills above restaurant pins.">
+          </div>
+        </li>
+
+        <li>
+          <div class="step-text">
+            <div>
+              <h3>Inspect Reviews, Menu &amp; Busy Times</h3>
+              <p>Select a restaurant pin to check customer reviews, menu photos, wheelchair access, and the live <em>Popular times</em> chart.</p>
+            </div>
+          </div>
+          <div class="step-image">
+            <img src="https://placehold.co/600x375/352C17/FFD166?text=Step+3:+Check+Reviews+%26+Menu" alt="Screenshot of a selected restaurant card showing star reviews, photos, and busy hours.">
+          </div>
+        </li>
+
+        <li>
+          <div class="step-text">
+            <div>
+              <h3>Save the Spot or Start Walking Directions</h3>
+              <p>Tap <strong>Save</strong> to bookmark it to your Favorites list, or tap <strong>Directions</strong> to walk or drive directly to the restaurant entrance.</p>
+            </div>
+          </div>
+          <div class="step-image">
+            <img src="https://placehold.co/600x375/352C17/FFD166?text=Step+4:+Save+or+Navigate" alt="Screenshot highlighting the Save and Directions action buttons on the restaurant panel.">
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Tutorial 3 -->
+    <section class="tutorial-section" aria-labelledby="tut3-heading">
+      <div class="tutorial-header">
+        <h2 id="tut3-heading">How to Use Street View</h2>
+        <p>Preview intersections, storefronts, and landmarks in 360 degrees before visiting.</p>
+      </div>
+
+      <ol class="tutorial-steps">
+        <li>
+          <div class="step-text">
+            <div>
+              <h3>Search for a Landmark or Drop a Pin</h3>
+              <p>Enter a street address or tap and hold anywhere on the map to drop a red pin at the spot you want to inspect.</p>
+            </div>
+          </div>
+          <div class="step-image">
+            <img src="https://placehold.co/600x375/3A1F2A/FF9D96?text=Step+1:+Drop+Pin+on+Map" alt="Screenshot showing a red map pin placed on a city intersection.">
+          </div>
+        </li>
+
+        <li>
+          <div class="step-text">
+            <div>
+              <h3>Open the Street View Thumbnail or Drag Pegman</h3>
+              <p>On mobile, tap the rounded Street View preview box in the bottom corner. On desktop, drag the yellow <strong>Pegman</strong> figure onto any blue-highlighted road.</p>
+            </div>
+          </div>
+          <div class="step-image">
+            <img src="https://placehold.co/600x375/3A1F2A/FF9D96?text=Step+2:+Launch+Street+View" alt="Screenshot showing blue Street View road coverage lines and Pegman icon.">
+          </div>
+        </li>
+
+        <li>
+          <div class="step-text">
+            <div>
+              <h3>Pan 360 Degrees &amp; Move Along the Street</h3>
+              <p>Click and drag (or swipe) to look around 360 degrees, pinch or scroll to zoom in on signs, and tap the on-road arrows to move forward.</p>
+            </div>
+          </div>
+          <div class="step-image">
+            <img src="https://placehold.co/600x375/3A1F2A/FF9D96?text=Step+3:+Explore+360+Panorama" alt="Screenshot inside Street View panorama showing navigation arrows along the street.">
+          </div>
+        </li>
+
+        <li>
+          <div class="step-text">
+            <div>
+              <h3>Compare Historical Dates &amp; Exit Back to Map</h3>
+              <p>Click <strong>See more dates</strong> (when available) to view how a street changed over the years, then press the back arrow to return to the map.</p>
+            </div>
+          </div>
+          <div class="step-image">
+            <img src="https://placehold.co/600x375/3A1F2A/FF9D96?text=Step+4:+View+Past+Imagery" alt="Screenshot showing the historical imagery date slider and back button in Street View.">
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Educational ICT Assignment &mdash; Google Maps Research &amp; User Guide</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="tutorial.html">Tutorials</a>
+        <a href="benefits.html">Benefits &amp; Risks</a>
+        <a href="survey.html">Survey</a>
+        <a href="results.html">Results</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
